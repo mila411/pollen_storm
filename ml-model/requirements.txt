@@ -30,7 +30,7 @@ jupyter==1.0.0
 python-dotenv==1.0.0
 
 # Geographic data
-geopandas==0.13.2
+geopandas==1.1.2
 folium==0.14.0
 
 # Performance
